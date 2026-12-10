@@ -197,11 +197,6 @@ WebMCP/
 └── README.md
 ```
 
-## Requirements
-
-- Omeka S 4.x or later
-- PHP 8.1+
-
 ## License
 
 Published under the GNU GPLv3 license. See [LICENSE](LICENSE).
