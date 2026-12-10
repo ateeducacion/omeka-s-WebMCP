@@ -15,6 +15,10 @@ An Omeka-S module that implements the [WebMCP standard](https://webmachinelearni
 - Omeka S 4.x
 - PHP 8.2+
 
+> Omeka S checks `omeka_version_constraint` when it discovers a module, but it does
+> not check the module's PHP requirement when installing from a ZIP. Upgrade PHP
+> before installing or activating this module.
+
 ## What is WebMCP?
 
 [WebMCP](https://webmachinelearning.github.io/webmcp/) is a W3C Community Group draft specification that lets web pages register tools via `navigator.modelContext.registerTool()` so AI agents (browser extensions, built-in browser agents) can discover and invoke them. Resources are registered with `navigator.modelContext.registerResource()`.
