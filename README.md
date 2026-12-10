@@ -10,6 +10,11 @@
 
 An Omeka-S module that implements the [WebMCP standard](https://webmachinelearning.github.io/webmcp/) to expose Omeka-S backend management capabilities to AI agents through the browser.
 
+## Requirements
+
+- Omeka S 4.x
+- PHP 8.2+
+
 ## What is WebMCP?
 
 [WebMCP](https://webmachinelearning.github.io/webmcp/) is a W3C Community Group draft specification that lets web pages register tools via `navigator.modelContext.registerTool()` so AI agents (browser extensions, built-in browser agents) can discover and invoke them. Resources are registered with `navigator.modelContext.registerResource()`.
