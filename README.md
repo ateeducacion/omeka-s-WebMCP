@@ -13,7 +13,7 @@ An Omeka-S module that implements the [WebMCP standard](https://webmachinelearni
 ## Requirements
 
 - Omeka S 4.x
-- PHP 8.2+
+- PHP 8.3+
 
 > Omeka S checks `omeka_version_constraint` when it discovers a module, but it does
 > not check the module's PHP requirement when installing from a ZIP. Upgrade PHP
