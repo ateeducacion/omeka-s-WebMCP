@@ -36,7 +36,13 @@ make test        # run PHPUnit tests
 make lint        # run PHP code style checker
 ```
 
-Open `http://localhost:8080`. Users created automatically (from `blueprint.json`, the same file as the Omeka S Playground):
+The stack uses the image `erseco/alpine-omeka-s:4.2` and stores the data in a SQLite file in the `omekas_data` volume, so there is no database service. SQLite support is experimental and for development only.
+`blueprint.json` is the same file as the Omeka S Playground: on the first start it installs Omeka S from its `install` block (title, locale, timezone, administrator), and on every start it applies the rest (users, this module, the demo site, sample items).
+To start again from scratch, run `make clean`.
+
+`blueprint.json` also creates three sample items with an image each, in Docker and in the Playground alike. Existing items (matched by title) are not created again.
+
+Open `http://localhost:8080`. Users created automatically (from `blueprint.json`; the administrator comes from `install.admin`):
 
 | Email | Role | Password |
 |-------|------|----------|
@@ -196,7 +202,7 @@ WebMCP/
 │   └── webmcp-resources.js           # Resource registrations
 ├── test/                             # PHPUnit tests
 ├── language/                         # Translations
-├── docker-compose.yml                # Dev stack
+├── docker-compose.yml                # Dev stack (alpine-omeka-s:4.2 on SQLite)
 ├── Makefile                          # Dev helpers
 └── README.md
 ```
