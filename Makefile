@@ -191,7 +191,6 @@ help:
 	@echo "  package           - Generate a .zip package of the module with version tag"
 	@echo ""
 	@echo "Data & module:"
-	@echo "  import-sample     - Import sample CSV inside the container"
 	@echo "  enable-module     - Enable this module inside Omeka S"
 	@echo ""
 	@echo "Dependencies:"
@@ -247,10 +246,6 @@ ps:
 	docker compose ps
 
 fresh: clean upd
-
-import-sample:
-	@echo "Importing sample CSV inside the container..."
-	docker compose exec omekas sh -lc 'php import_cli.php "$$OMEKA_CSV_IMPORT_FILE"'
 
 enable-module:
 	@echo "Enabling WebMCP module inside Omeka S..."
