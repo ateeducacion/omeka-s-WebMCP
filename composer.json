@@ -1,5 +1,5 @@
 {
-    "name": "erseco/omeka-s-webmcp",
+    "name": "ateeducacion/omeka-s-webmcp",
     "description": "WebMCP module for Omeka S - exposes management capabilities to AI agents",
     "type": "omeka-s-module",
     "license": "GPL-3.0-or-later",
@@ -9,9 +9,9 @@
             "email": "ate.educacion@gobiernodecanarias.org"
         }
     ],
-    "homepage": "https://github.com/erseco/omeka-s-WebMCP",
+    "homepage": "https://github.com/ateeducacion/omeka-s-WebMCP",
     "support": {
-        "issues": "https://github.com/erseco/omeka-s-WebMCP/issues"
+        "issues": "https://github.com/ateeducacion/omeka-s-WebMCP/issues"
     },
     "keywords": [
         "Omeka S",
