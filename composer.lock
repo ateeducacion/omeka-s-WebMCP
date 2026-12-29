@@ -3719,7 +3719,7 @@
             "version": "dev-master",
             "source": {
                 "type": "git",
-                "url": "https://github.com/zerocrates/extract-tagged-strings.git",
+                "url": "git@github.com:zerocrates/extract-tagged-strings.git",
                 "reference": "e3a4408c63ec4a6f5b86499d382749af5535d5bf"
             },
             "dist": {
